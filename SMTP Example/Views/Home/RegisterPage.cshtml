@@ -1,0 +1,38 @@
+﻿@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{
+	ViewData["Title"] = "Register Page";
+}
+
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <title>"Register Page"</title>
+    </head>
+    <body>
+        <form asp-controller="Home" asp-action="Register" method="post" >
+             @Html.AntiForgeryToken()
+
+            <h3>Register</h3>
+
+            <label for="username">Username</label>
+            <input class="input" type="text" placeholder="Write username"
+                id="username" name="username"
+                autocomplete="off"
+                />
+
+           <label for="email">Email</label>
+           <input class="input" type="email" placeholder="Write Email"
+                id="email" name="email"
+                autocomplete="off" />
+ 
+            <label for="password">Password</label>
+            <input class="input" type="password" placeholder="Write password"
+                id="password" name="password"
+                autocomplete="off"
+                />
+            <button type="submit">Register</button>
+        </form>
+    
+    </body>
+    </html>

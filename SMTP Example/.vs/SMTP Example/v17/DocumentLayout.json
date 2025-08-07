@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BD1D3D-6884-4BBF-BA88-6434F1D41003}|SMTP Example.csproj|c:\\users\\fvz_g\\desktop\\projeler\\smtp example\\smtp example\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1BD1D3D-6884-4BBF-BA88-6434F1D41003}|SMTP Example.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BD1D3D-6884-4BBF-BA88-6434F1D41003}|SMTP Example.csproj|c:\\users\\fvz_g\\desktop\\projeler\\smtp example\\smtp example\\views\\home\\verifycodepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C1BD1D3D-6884-4BBF-BA88-6434F1D41003}|SMTP Example.csproj|solutionrelative:views\\home\\verifycodepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BD1D3D-6884-4BBF-BA88-6434F1D41003}|SMTP Example.csproj|c:\\users\\fvz_g\\desktop\\projeler\\smtp example\\smtp example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1BD1D3D-6884-4BBF-BA88-6434F1D41003}|SMTP Example.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BD1D3D-6884-4BBF-BA88-6434F1D41003}|SMTP Example.csproj|c:\\users\\fvz_g\\desktop\\projeler\\smtp example\\smtp example\\views\\home\\registerpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C1BD1D3D-6884-4BBF-BA88-6434F1D41003}|SMTP Example.csproj|solutionrelative:views\\home\\registerpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BD1D3D-6884-4BBF-BA88-6434F1D41003}|SMTP Example.csproj|c:\\users\\fvz_g\\desktop\\projeler\\smtp example\\smtp example\\views\\home\\loginpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C1BD1D3D-6884-4BBF-BA88-6434F1D41003}|SMTP Example.csproj|solutionrelative:views\\home\\loginpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\Views\\Home\\RegisterPage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\RegisterPage.cshtml",
+              "ToolTip": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\Views\\Home\\RegisterPage.cshtml",
+              "RelativeToolTip": "Views\\Home\\RegisterPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T10:56:11.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAwwGkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T08:39:46.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VerifyCodePage.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\Views\\Home\\VerifyCodePage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\VerifyCodePage.cshtml",
+              "ToolTip": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\Views\\Home\\VerifyCodePage.cshtml",
+              "RelativeToolTip": "Views\\Home\\VerifyCodePage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T12:24:44.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T12:34:26.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\Views\\Home\\LoginPage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\LoginPage.cshtml",
+              "ToolTip": "C:\\Users\\Fvz_g\\Desktop\\Projeler\\SMTP Example\\SMTP Example\\Views\\Home\\LoginPage.cshtml",
+              "RelativeToolTip": "Views\\Home\\LoginPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T12:04:36.524Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

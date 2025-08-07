@@ -1,0 +1,34 @@
+﻿@addTagHelper *,Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{     ViewData["Title"] = "Login Page"; 
+ } 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Log In</title>
+</head>
+<body>
+    <form asp-controller="Home" asp-action="Login" method="post">
+
+        @Html.AntiForgeryToken() <!--CSRF koruması-->
+
+        <h3>Login Here</h3>
+        <label for="username">Username</label>
+        <input class="input" type="text" placeholder="Write Username"
+        id="username" name="username" autocomplete="off"/>
+
+        <label for="password">Password</label>
+        <input class="input" type="password" placeholder="Write Password"
+        id="password" name="password" autocomplete="off"/>
+        
+        <button type="submit">Log In</button>
+
+        @if (!string.IsNullOrEmpty(ViewBag.ErrorMessage))
+        {
+            <p>@ViewBag.ErrorMessage</p>
+        }
+    </form>
+        <p>If not have account <a asp-controller="Home" asp-action="RegisterPage">click it</a></p>
+    </body>
+    </html>
